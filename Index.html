@@ -1,0 +1,843 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gem Posh Pavilion | Best Hair Studio in Ikorodu</title>
+    
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="Premium wig install, revamp & styling services in Gbaga, Ikorodu. Invisible lace, custom comfort. Book your appointment on WhatsApp today!">
+    <meta name="keywords" content="wig install, hair stylist, Ikorodu, lace front, wig revamp, Gem Posh Pavilion, Gbaga, hair salon">
+    <meta name="author" content="Gem Posh Pavilion">
+    <meta name="robots" content="index, follow">
+    
+    <!-- Open Graph / Social Sharing -->
+    <meta property="og:title" content="Gem Posh Pavilion | Best Hair Studio in Ikorodu">
+    <meta property="og:description" content="Flawless wig installs, revamps & styling. Invisible lace. Custom comfort. Book now!">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://gemposhpavilion.com">
+    <meta property="og:image" content="https://images.unsplash.com/photo-1562322140-8baeececf3df?ixlib=rb-1.2.1&auto=format&fit=crop&w=1950&q=80">
+    
+    <!-- Schema.org LocalBusiness Markup -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "BeautySalon",
+      "name": "Gem Posh Pavilion",
+      "image": "https://images.unsplash.com/photo-1562322140-8baeececf3df",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Gbaga",
+        "addressLocality": "Ikorodu",
+        "addressRegion": "Lagos",
+        "addressCountry": "NG"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 6.6156,
+        "longitude": 3.5106
+      },
+      "telephone": "+2349023970746",
+      "priceRange": "₦₦",
+      "openingHours": "Mo-Sa 09:00-19:00",
+      "url": "https://gemposhpavilion.com"
+    }
+    </script>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    
+    <style>
+        :root {
+            --gold: #D4AF37;
+            --gold-dark: #b59226;
+            --black: #111111;
+            --white: #ffffff;
+            --grey: #f4f4f4;
+            --grey-dark: #333333;
+            --shadow: 0 5px 20px rgba(0,0,0,0.15);
+            --transition: all 0.3s ease;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        html {
+            scroll-behavior: smooth;
+        }
+        
+        body {
+            font-family: 'Poppins', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            color: var(--black);
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        /* Typography */
+        h1, h2, h3, h4 {
+            font-family: 'Playfair Display', serif;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 1rem;
+            line-height: 1.3;
+        }
+        
+        h1 { font-size: 2.8rem; }
+        h2 { font-size: 2.2rem; color: var(--gold); }
+        h3 { font-size: 1.5rem; color: var(--black); }
+        
+        @media (max-width: 768px) {
+            h1 { font-size: 2.2rem; }
+            h2 { font-size: 1.8rem; }
+            h3 { font-size: 1.3rem; }
+        }
+
+        /* Buttons */
+        .btn {
+            display: inline-block;
+            background-color: var(--gold);
+            color: var(--white);
+            padding: 16px 36px;
+            text-decoration: none;
+            font-weight: 600;
+            border-radius: 50px;
+            text-transform: uppercase;
+            transition: var(--transition);
+            border: 2px solid var(--gold);
+            cursor: pointer;
+            font-size: 0.95rem;
+            letter-spacing: 0.5px;
+            box-shadow: 0 4px 15px rgba(212, 175, 55, 0.4);
+        }
+        
+        .btn:hover {
+            background-color: var(--gold-dark);
+            transform: translateY(-3px);
+            box-shadow: 0 6px 20px rgba(212, 175, 55, 0.6);
+        }
+        
+        .btn-outline {
+            background-color: transparent;
+            border: 2px solid var(--gold);
+            color: var(--gold);
+        }
+        
+        .btn-outline:hover {
+            background-color: var(--gold);
+            color: var(--white);
+        }
+        
+        .btn-black {
+            background-color: var(--black);
+            border-color: var(--black);
+        }
+        
+        .btn-black:hover {
+            background-color: #222;
+            transform: translateY(-3px);
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(rgba(0,0,0,0.75), rgba(0,0,0,0.85)), url('https://images.unsplash.com/photo-1562322140-8baeececf3df?ixlib=rb-1.2.1&auto=format&fit=crop&w=1950&q=80');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            height: 100vh;
+            min-height: 650px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: var(--white);
+            padding: 20px;
+            position: relative;
+        }
+        
+        .hero-content {
+            max-width: 800px;
+            padding: 20px;
+            animation: fadeInUp 1s ease-out;
+        }
+        
+        .hero h1 {
+            color: var(--gold);
+            margin-bottom: 1.5rem;
+            text-shadow: 0 2px 10px rgba(0,0,0,0.3);
+        }
+        
+        .hero p {
+            font-size: 1.3rem;
+            margin-bottom: 2.5rem;
+            font-weight: 300;
+            opacity: 0.95;
+        }
+        
+        .hero-buttons {
+            display: flex;
+            gap: 15px;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        /* Sections */
+        section {
+            padding: 80px 20px;
+            text-align: center;
+        }
+        
+        .section-title {
+            margin-bottom: 3rem;
+            position: relative;
+            display: inline-block;
+        }
+        
+        .section-title::after {
+            content: '';
+            position: absolute;
+            bottom: -10px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 60px;
+            height: 3px;
+            background-color: var(--gold);
+        }
+        
+        .problem-section { 
+            background-color: var(--white); 
+        }
+        
+        .solution-section { 
+            background: linear-gradient(135deg, var(--black) 0%, #1a1a1a 100%); 
+            color: var(--white); 
+        }
+        
+        .solution-section h2 {
+            color: var(--gold);
+        }
+        
+        .services-section { 
+            background-color: var(--grey); 
+        }
+        
+        /* Services Grid */
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+            max-width: 1200px;
+            margin: 0 auto 40px;
+        }
+        
+        .service-card {
+            background: var(--white);
+            padding: 40px 30px;
+            border-radius: 16px;
+            box-shadow: var(--shadow);
+            border-top: 4px solid var(--gold);
+            transition: var(--transition);
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .service-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 35px rgba(0,0,0,0.2);
+        }
+        
+        .service-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 4px;
+            background: linear-gradient(90deg, var(--gold), #f0e68c, var(--gold));
+            transform: scaleX(0);
+            transform-origin: left;
+            transition: transform 0.4s ease;
+        }
+        
+        .service-card:hover::before {
+            transform: scaleX(1);
+        }
+        
+        .service-icon {
+            font-size: 2.5rem;
+            color: var(--gold);
+            margin-bottom: 20px;
+            display: block;
+        }
+
+        /* Testimonials */
+        .testimonials-section {
+            background-color: var(--white);
+        }
+        
+        .testimonial-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        
+        .testimonial-card {
+            background: var(--grey);
+            padding: 30px;
+            border-radius: 16px;
+            text-align: left;
+            position: relative;
+            box-shadow: var(--shadow);
+        }
+        
+        .testimonial-card::before {
+            content: '"';
+            position: absolute;
+            top: 15px;
+            left: 20px;
+            font-size: 5rem;
+            color: rgba(212, 175, 55, 0.2);
+            font-family: Georgia, serif;
+            line-height: 1;
+        }
+        
+        .testimonial-text {
+            margin-bottom: 20px;
+            position: relative;
+            z-index: 1;
+            font-style: italic;
+        }
+        
+        .testimonial-author {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+        
+        .author-avatar {
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            background: var(--gold);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--white);
+            font-weight: bold;
+            flex-shrink: 0;
+        }
+        
+        .author-info h4 {
+            margin-bottom: 3px;
+            font-size: 1.1rem;
+        }
+        
+        .author-info p {
+            color: var(--gold-dark);
+            font-size: 0.9rem;
+            margin: 0;
+        }
+
+        /* Social Proof */
+        .social-proof {
+            background: linear-gradient(135deg, var(--black) 0%, #1a1a1a 100%);
+            color: var(--white);
+            padding: 70px 20px;
+        }
+        
+        .tiktok-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            color: var(--gold);
+            font-weight: 600;
+            text-decoration: none;
+            font-size: 1.4rem;
+            margin-top: 20px;
+            transition: var(--transition);
+            padding: 12px 25px;
+            border: 2px solid var(--gold);
+            border-radius: 50px;
+        }
+        
+        .tiktok-link:hover {
+            background-color: var(--gold);
+            color: var(--black);
+            transform: translateY(-3px);
+        }
+        
+        .tiktok-icon {
+            font-size: 1.8rem;
+        }
+
+        /* Final CTA */
+        .cta-section {
+            background: linear-gradient(135deg, var(--gold) 0%, #c5a432 100%);
+            padding: 70px 20px;
+        }
+        
+        .cta-section h2 {
+            color: var(--black);
+        }
+        
+        .cta-section p {
+            font-size: 1.2rem;
+            max-width: 600px;
+            margin: 0 auto 30px;
+            font-weight: 500;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #0a0a0a;
+            color: #aaa;
+            padding: 50px 20px 30px;
+            text-align: center;
+        }
+        
+        .footer-logo {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.8rem;
+            color: var(--gold);
+            margin-bottom: 20px;
+            display: block;
+            text-decoration: none;
+        }
+        
+        .footer-links {
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+            margin: 25px 0;
+            flex-wrap: wrap;
+        }
+        
+        .footer-links a {
+            color: #ccc;
+            text-decoration: none;
+            transition: var(--transition);
+            font-weight: 500;
+        }
+        
+        .footer-links a:hover {
+            color: var(--gold);
+        }
+        
+        .contact-info {
+            margin: 25px 0;
+            line-height: 2.2;
+        }
+        
+        .contact-info a {
+            color: var(--gold);
+            text-decoration: none;
+            transition: var(--transition);
+        }
+        
+        .contact-info a:hover {
+            color: var(--white);
+            text-decoration: underline;
+        }
+        
+        .copyright {
+            margin-top: 30px;
+            padding-top: 20px;
+            border-top: 1px solid #222;
+            font-size: 0.9rem;
+            color: #777;
+        }
+
+        /* Floating WhatsApp Button */
+        .whatsapp-float {
+            position: fixed;
+            width: 60px;
+            height: 60px;
+            bottom: 25px;
+            right: 25px;
+            background-color: #25D366;
+            color: white;
+            border-radius: 50px;
+            text-align: center;
+            box-shadow: 0 4px 20px rgba(37, 211, 102, 0.5);
+            z-index: 1000;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 28px;
+            text-decoration: none;
+            transition: var(--transition);
+            animation: pulse 2s infinite;
+        }
+        
+        .whatsapp-float:hover {
+            transform: scale(1.1) translateY(-3px);
+            box-shadow: 0 6px 25px rgba(37, 211, 102, 0.7);
+            animation: none;
+        }
+        
+        .whatsapp-tooltip {
+            position: absolute;
+            bottom: 70px;
+            right: 0;
+            background: var(--black);
+            color: white;
+            padding: 8px 15px;
+            border-radius: 8px;
+            font-size: 0.85rem;
+            white-space: nowrap;
+            opacity: 0;
+            transition: opacity 0.3s;
+            pointer-events: none;
+        }
+        
+        .whatsapp-float:hover .whatsapp-tooltip {
+            opacity: 1;
+        }
+
+        /* Animations */
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        @keyframes pulse {
+            0% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.7); }
+            70% { box-shadow: 0 0 0 15px rgba(37, 211, 102, 0); }
+            100% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0); }
+        }
+        
+        /* Scroll indicator */
+        .scroll-indicator {
+            position: absolute;
+            bottom: 30px;
+            left: 50%;
+            transform: translateX(-50%);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            color: var(--white);
+            opacity: 0.8;
+            animation: bounce 2s infinite;
+            text-decoration: none;
+        }
+        
+        .scroll-indicator span {
+            font-size: 0.85rem;
+            margin-bottom: 8px;
+            letter-spacing: 1px;
+        }
+        
+        .scroll-indicator .arrow {
+            width: 20px;
+            height: 20px;
+            border-right: 2px solid var(--white);
+            border-bottom: 2px solid var(--white);
+            transform: rotate(45deg);
+        }
+        
+        @keyframes bounce {
+            0%, 20%, 50%, 80%, 100% { transform: translateX(-50%) translateY(0); }
+            40% { transform: translateX(-50%) translateY(-15px); }
+            60% { transform: translateX(-50%) translateY(-8px); }
+        }
+
+        /* Mobile Optimization */
+        @media (max-width: 768px) {
+            section { padding: 60px 20px; }
+            .hero { min-height: 600px; height: auto; padding: 100px 20px 80px; }
+            .hero-buttons { flex-direction: column; align-items: center; }
+            .btn { width: 100%; max-width: 300px; }
+            .whatsapp-float {
+                width: 55px;
+                height: 55px;
+                bottom: 20px;
+                right: 20px;
+                font-size: 24px;
+            }
+        }
+        
+        /* Loading Animation */
+        .page-loader {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: var(--black);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            z-index: 9999;
+            transition: opacity 0.5s, visibility 0.5s;
+        }
+        
+        .loader-content {
+            text-align: center;
+        }
+        
+        .loader-logo {
+            font-family: 'Playfair Display', serif;
+            font-size: 2rem;
+            color: var(--gold);
+            margin-bottom: 25px;
+            letter-spacing: 2px;
+        }
+        
+        .loader-spinner {
+            width: 50px;
+            height: 50px;
+            border: 4px solid rgba(212, 175, 55, 0.3);
+            border-top: 4px solid var(--gold);
+            border-radius: 50%;
+            animation: spin 1s linear infinite;
+            margin: 0 auto 20px;
+        }
+        
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+        
+        .page-loaded .page-loader {
+            opacity: 0;
+            visibility: hidden;
+        }
+    </style>
+</head>
+<body>
+    <!-- Page Loader -->
+    <div class="page-loader">
+        <div class="loader-content">
+            <div class="loader-logo">GEM POSH PAVILION</div>
+            <div class="loader-spinner"></div>
+            <p style="color: var(--gold); font-weight: 300;">Loading luxury...</p>
+        </div>
+    </div>
+
+    <!-- Hero Section -->
+    <header class="hero">
+        <div class="hero-content">
+            <h1>Gem Posh Pavilion</h1>
+            <p>Wig Install • Revamp • Styling in Gbaga, Ikorodu</p>
+            <div class="hero-buttons">
+                <a href="https://wa.me/2349023970746?text=Hi%20Gem%20Posh!%20I'd%20like%20to%20book%20an%20appointment." class="btn">Book Appointment</a>
+                <a href="#services" class="btn btn-outline">View Services</a>
+            </div>
+        </div>
+        <a href="#problem" class="scroll-indicator" aria-label="Scroll down">
+            <span>EXPLORE</span>
+            <div class="arrow"></div>
+        </a>
+    </header>
+
+    <!-- Problem Section -->
+    <section id="problem" class="problem-section">
+        <h2 class="section-title">Is Your Hair Letting You Down?</h2>
+        <p style="max-width: 650px; margin: 0 auto; font-size: 1.1rem;">
+            Don't settle for thick lace, uncomfortable installs, or outdated styles. 
+            Stop worrying about your wig looking "tacky" or damaging your edges. 
+            You deserve to feel confident and look flawless every single day.
+        </p>
+    </section>
+
+    <!-- Solution Section -->
+    <section class="solution-section">
+        <h2 class="section-title">The Gem Posh Solution</h2>
+        <p style="max-width: 650px; margin: 0 auto; font-size: 1.1rem; opacity: 0.95;">
+            We specialize in <strong style="color: var(--gold);">invisible lace</strong> and <strong style="color: var(--gold);">custom comfort</strong>. 
+            Whether you need a fresh install, a total revamp, or a stunning new style, 
+            we make sure you look expensive and feel unstoppable. 
+            <br><br>
+            ✨ Premium products • Expert technique • Personalized attention
+        </p>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services-section">
+        <h2 class="section-title">Our Services</h2>
+        <div class="services-grid">
+            <div class="service-card">
+                <span class="service-icon">✨</span>
+                <h3>Wig Install</h3>
+                <p>Flawless, invisible lace application with secure, comfortable bonding that lasts 2-4 weeks. Natural hairline guaranteed.</p>
+            </div>
+            <div class="service-card">
+                <span class="service-icon">🔄</span>
+                <h3>Wig Revamp</h3>
+                <p>We wash, detangle, re-style, and breathe new life into your old units. Bring your wig back to its former glory.</p>
+            </div>
+            <div class="service-card">
+                <span class="service-icon">💇</span>
+                <h3>Custom Styling</h3>
+                <p>Bespoke cuts, curls, braids, and color treatments designed to complement your face shape and personal style.</p>
+            </div>
+        </div>
+        <a href="https://wa.me/2349023970746?text=Hi!%20Please%20send%20me%20your%20price%20list." class="btn btn-black">View Price List</a>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials-section">
+        <h2 class="section-title">Client Love</h2>
+        <div class="testimonial-grid">
+            <div class="testimonial-card">
+                <p class="testimonial-text">"I've never felt more confident! The lace was truly invisible and the install lasted 3 weeks without lifting. Gem Posh is my forever stylist!"</p>
+                <div class="testimonial-author">
+                    <div class="author-avatar">CA</div>
+                    <div class="author-info">
+                        <h4>Chioma A.</h4>
+                        <p>Regular Client • Gbaga</p>
+                    </div>
+                </div>
+            </div>
+            <div class="testimonial-card">
+                <p class="testimonial-text">"They revived my old wig and it looks BRAND NEW! The styling was exactly what I wanted. Worth every naira!"</p>
+                <div class="testimonial-author">
+                    <div class="author-avatar">BN</div>
+                    <div class="author-info">
+                        <h4>Blessing N.</h4>
+                        <p>Revamp Client • Ikorodu</p>
+                    </div>
+                </div>
+            </div>
+            <div class="testimonial-card">
+                <p class="testimonial-text">"Professional, clean space, and so patient with my requests. My edges are healthier than ever. Highly recommend!"</p>
+                <div class="testimonial-author">
+                    <div class="author-avatar">FE</div>
+                    <div class="author-info">
+                        <h4>Folake E.</h4>
+                        <p>New Client • Lagos</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Social Proof -->
+    <section class="social-proof">
+        <h2 class="section-title">See The Transformations</h2>
+        <p style="max-width: 600px; margin: 0 auto 25px; font-size: 1.1rem; opacity: 0.95;">
+            Watch real clients glow up with our signature installs and styling. 
+            New transformations posted weekly!
+        </p>
+        <a href="https://tiktok.com/@gem.posh.pavilion" target="_blank" rel="noopener noreferrer" class="tiktok-link">
+            <span class="tiktok-icon">🎵</span> @gem.posh.pavilion on TikTok
+        </a>
+    </section>
+
+    <!-- Final CTA -->
+    <section class="cta-section">
+        <h2>Ready to Glow Up?</h2>
+        <p>Slots fill up fast! Secure your appointment today and step into your confidence.</p>
+        <a href="https://wa.me/2349023970746?text=Hi%20Gem%20Posh!%20I%27m%20ready%20to%20book%20my%20appointment.%20What%20slots%20do%20you%20have%20this%20week%3F" class="btn btn-black">Chat on WhatsApp Now</a>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <a href="#" class="footer-logo">Gem Posh Pavilion</a>
+        <p style="max-width: 500px; margin: 0 auto 20px; font-size: 1.05rem;">
+            Premium hair studio specializing in invisible lace installs, wig revamps, and custom styling in the heart of Ikorodu.
+        </p>
+        
+        <div class="footer-links">
+            <a href="#services">Services</a>
+            <a href="https://wa.me/2349023970746?text=Hi!%20I%27d%20like%20to%20know%20more%20about%20your%20services." aria-label="Contact us on WhatsApp">Contact</a>
+            <a href="https://tiktok.com/@gem.posh.pavilion" target="_blank" rel="noopener noreferrer">TikTok</a>
+            <a href="#" aria-label="View our location on Google Maps">Location</a>
+        </div>
+        
+        <div class="contact-info">
+            <div>📍 Gbaga, Ikorodu, Lagos</div>
+            <div>📞 <a href="tel:+2349023970746">0902 397 0746</a></div>
+            <div>💬 <a href="https://wa.me/2349023970746">WhatsApp Available</a></div>
+            <div>🕒 Mon-Sat: 9AM - 7PM</div>
+        </div>
+        
+        <p class="copyright">
+            &copy; <span id="year"></span> Gem Posh Pavilion. All rights reserved.<br>
+            <small style="color: #555; display: block; margin-top: 8px;">Crafted with ✨ for confident women</small>
+        </p>
+    </footer>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/2349023970746?text=Hi%20Gem%20Posh!%20I%20have%20a%20quick%20question." class="whatsapp-float" target="_blank" rel="noopener noreferrer" aria-label="Chat with us on WhatsApp">
+        <span style="font-size: 28px;">💬</span>
+        <span class="whatsapp-tooltip">Message us!</span>
+    </a>
+
+    <!-- JavaScript for Interactions -->
+    <script>
+        // Remove loader when page is fully loaded
+        window.addEventListener('load', function() {
+            setTimeout(() => {
+                document.body.classList.add('page-loaded');
+            }, 800);
+        });
+        
+        // Update copyright year dynamically
+        document.getElementById('year').textContent = new Date().getFullYear();
+        
+        // Smooth scroll for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+        
+        // Add scroll effect to header
+        window.addEventListener('scroll', function() {
+            const hero = document.querySelector('.hero');
+            if (window.scrollY > 100) {
+                hero.style.backgroundAttachment = 'scroll';
+            } else {
+                hero.style.backgroundAttachment = 'fixed';
+            }
+        });
+        
+        // Simple animation on scroll for service cards
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+        
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, observerOptions);
+        
+        // Observe service cards
+        document.querySelectorAll('.service-card').forEach((card, index) => {
+            card.style.opacity = '0';
+            card.style.transform = 'translateY(20px)';
+            card.style.transition = 'opacity 0.5s ease, transform 0.5s ease';
+            card.style.transitionDelay = `${index * 0.15}s`;
+            observer.observe(card);
+        });
+    </script>
+</body>
+</html>
